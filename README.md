@@ -13,12 +13,16 @@ I'm open to **working student, internship and thesis positions** in medical AI a
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **CarePriority** (2026) | Dashboard prototype that scores the deterioration risk of patients who have left the ICU, and explains why the risk is raised | Python, PyTorch, HTML/CSS/JavaScript |
-| **MelaninBlind** | Concept for skin lesion triage that uses electrical impedance instead of images, to reduce skin-tone bias | Biomedical signal concept |
-| **Medical image registration** (2024) | Deep-learning image registration for the Siemens Healthineers D&A Challenge | Deep learning |
-| **Muscle fatigue analysis** (2023–24) | Analysis of high-density surface EMG signals | MATLAB |
+| **CarePriority** (2026) | Dashboard prototype that ranks patients who have left the ICU by deterioration risk, shows the reasons, and asks a nurse to confirm before a doctor is notified | Python, PyTorch, Streamlit |
+| **MelaninBlind patch** (2026) | Skin patch concept that compares the electrical impedance of a lesion with nearby healthy skin, to support triage without relying on skin colour. Tested so far on simulated data | Python, LTspice, ESP32 |
+| **Muscle sensor research** (2026) | Estimates the nerve signals muscles send about their length and speed, from motion capture and EMG. The software runs about 400 times faster than real time on one recorded session | Python, SciPy, Vicon, Delsys EMG |
+| **Lab automation for eLabFTW** (2026) | Matches chemical safety documents to the right entry in a digital lab notebook by CAS number and name, with a person reviewing the matches | Python, REST API, automated tests |
+| **Hospital robotics, VRS × ZHAW** (2026) | Team project: a framework to help hospitals choose and evaluate service robots, and an analysis of why a robot stops when nobody is in its way | Staff surveys, log analysis, HTML |
 
-There is more about each one in my [portfolio](https://anumbme.github.io/#work).
+CarePriority and MelaninBlind are research prototypes, not medical devices.
+
+**Earlier work:** deep-learning medical image registration for the Siemens Healthineers D&A Challenge (2024), and muscle
+fatigue analysis from high-density surface EMG in MATLAB (2023–24). More in my [portfolio](https://anumbme.github.io/#work).
 
 ## Experience
 
